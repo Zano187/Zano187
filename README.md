@@ -3,7 +3,6 @@
 ---
 My name is Brezano, I am based in South Africa, and I am:
 - 🎓 A backend-focused Junior Software Developer passionate about clean architecture and reliable systems.
-- 🚀 Currently learning C# and strengthening my backend development skills.
 - 🛠️ Working with Java, Spring Boot, Git/GitHub, SQL.
 - 📬 Reachable at: *liebenbergb573@gmail.com*
 
